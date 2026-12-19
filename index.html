@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antonio F. Tepace — Portfolio</title>
+  <meta name="description" content="Portfolio of Antonio F. Tepace — third-year student at Cavite State University, Main Campus. Python, PHP, and SQL." />
+  <meta name="theme-color" content="#09090c" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' fill='%23e6b26b' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <!-- Matches your file name: style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top">
+      <span class="brand__mark">AT</span>
+      <span class="brand__name">Antonio F. Tepace</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="pulse"></span> Portfolio — 2026</p>
+
+          <h1 class="hero__title">
+            Antonio F.
+            <em>Tepace</em>
+          </h1>
+
+          <p class="hero__lede">
+            A third-year student at Cavite State University — Main Campus,
+            building database-driven web applications with
+            <strong>Python</strong>, <strong>PHP</strong>, and <strong>SQL</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Get in touch</a>
+            <a class="btn btn--ghost" href="#about">About me</a>
+          </div>
+
+          <dl class="hero__meta">
+            <div>
+              <dt>Based in</dt>
+              <dd>Trece Martires City, Cavite</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Python · PHP · SQL</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Open to internships</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Orbiting cards stage -->
+        <div class="hero__stage">
+          <div class="orbit-stage" role="group" aria-label="Highlights about Antonio">
+
+            <span class="deco deco--inner" aria-hidden="true"></span>
+            <span class="deco deco--outer" aria-hidden="true"></span>
+
+            <!-- Centre avatar — matches profile.jpeg -->
+            <div class="orbit-core">
+              <img id="avatar" src="image/profile.jpeg" alt="Portrait of Antonio F. Tepace" width="220" height="220" />
+              <span class="orbit-core__fallback" id="avatarFallback" hidden>AT</span>
+            </div>
+
+            <!-- Inner ring — skill chips -->
+            <div class="orbit orbit--inner">
+              <div class="slot" style="--angle: 0deg; --delay: 0s;">
+                <span class="chip">Python</span>
+              </div>
+              <div class="slot" style="--angle: 120deg; --delay: -13.3333s;">
+                <span class="chip">PHP</span>
+              </div>
+              <div class="slot" style="--angle: 240deg; --delay: -26.6667s;">
+                <span class="chip">SQL</span>
+              </div>
+            </div>
+
+            <!-- Outer ring — info cards -->
+            <div class="orbit orbit--outer">
+              <div class="slot" style="--angle: 60deg; --delay: -10.6667s;">
+                <article class="card">
+                  <span class="card__k">Profile</span>
+                  <p class="card__v">20 years old</p>
+                  <p class="card__s">Born June 27, 2006</p>
+                </article>
+              </div>
+
+              <div class="slot" style="--angle: 180deg; --delay: -32s;">
+                <article class="card">
+                  <span class="card__k">Location</span>
+                  <p class="card__v">Trece Martires City</p>
+                  <p class="card__s">Cavite, Philippines</p>
+                </article>
+              </div>
+
+              <div class="slot" style="--angle: 300deg; --delay: -53.3333s;">
+                <article class="card">
+                  <span class="card__k">Education</span>
+                  <p class="card__v">Cavite State University</p>
+                  <p class="card__s">Main Campus · 3rd Year</p>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================= ABOUT ============================= -->
+    <section class="section" id="about">
+      <div class="section__inner reveal">
+        <p class="eyebrow">About</p>
+        <h2 class="section__title">
+          Building software with care, <em>one query at a time.</em>
+        </h2>
+
+        <p class="prose">
+          Antonio F. Tepace is a third-year undergraduate student at Cavite State
+          University — Main Campus, currently pursuing a degree in the field of
+          information technology and computing. Based in Trece Martires City,
+          Cavite, he works primarily with Python, PHP, and SQL, and is
+          particularly interested in the design and development of
+          database-driven web applications.
+        </p>
+
+        <p class="prose">
+          His work emphasizes clean and maintainable code, sound data modelling,
+          and practical solutions to real problems. He is currently seeking
+          opportunities — such as internships and collaborative projects — where
+          he can apply his skills and continue to grow as a developer.
+        </p>
+
+        <div class="facts">
+          <div class="fact">
+            <span class="fact__k">Full name</span>
+            <span class="fact__v">Antonio F. Tepace</span>
+          </div>
+          <div class="fact">
+            <span class="fact__k">Age</span>
+            <span class="fact__v">20 years old</span>
+          </div>
+          <div class="fact">
+            <span class="fact__k">Date of birth</span>
+            <span class="fact__v">June 27, 2006</span>
+          </div>
+          <div class="fact">
+            <span class="fact__k">Location</span>
+            <span class="fact__v">Trece Martires City, Cavite</span>
+          </div>
+          <div class="fact">
+            <span class="fact__k">Languages</span>
+            <span class="fact__v">Python · PHP · SQL</span>
+          </div>
+          <div class="fact">
+            <span class="fact__k">University</span>
+            <span class="fact__v">Cavite State University — Main Campus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= SKILLS ============================= -->
+    <section class="section" id="skills">
+      <div class="section__inner reveal">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section__title">The tools I <em>work with.</em></h2>
+
+        <div class="skills">
+          <article class="skill">
+            <h3 class="skill__name">Python</h3>
+            <p class="skill__desc">
+              Scripting, automation, data handling, and the backend logic behind
+              small-to-medium applications.
+            </p>
+            <ul class="skill__list">
+              <li>Scripting &amp; automation</li>
+              <li>Data processing</li>
+              <li>Backend logic</li>
+            </ul>
+          </article>
+
+          <article class="skill">
+            <h3 class="skill__name">PHP</h3>
+            <p class="skill__desc">
+              Server-side web development — from form handling and sessions to
+              structured, maintainable application code.
+            </p>
+            <ul class="skill__list">
+              <li>Server-side rendering</li>
+              <li>Form &amp; session handling</li>
+              <li>CRUD applications</li>
+            </ul>
+          </article>
+
+          <article class="skill">
+            <h3 class="skill__name">SQL</h3>
+            <p class="skill__desc">
+              Designing relational schemas, writing queries, and keeping data
+              consistent and easy to reason about.
+            </p>
+            <ul class="skill__list">
+              <li>Schema design</li>
+              <li>Joins &amp; aggregation</li>
+              <li>Normalization</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= EDUCATION ============================= -->
+    <section class="section" id="education">
+      <div class="section__inner reveal">
+        <p class="eyebrow">Education</p>
+        <h2 class="section__title">Where I'm <em>learning.</em></h2>
+
+        <div class="edu">
+          <div class="edu__main">
+            <h3 class="edu__school">Cavite State University</h3>
+            <p class="edu__campus">Main Campus — Indang, Cavite</p>
+          </div>
+          <div class="edu__side">
+            <span class="edu__badge">3rd Year</span>
+            <span class="edu__badge edu__badge--muted">Present</span>
+          </div>
+        </div>
+
+        <p class="prose">
+          Currently in the third year of an undergraduate programme in
+          information technology and computing, with coursework centred on
+          programming, database systems, and software development.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ============================= -->
+    <section class="section section--contact" id="contact">
+      <div class="section__inner reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section__title">Let's build something <em>together.</em></h2>
+
+        <p class="prose">
+          I'm open to internships, freelance work, and student collaborations.
+          Reach me through either of my email addresses below.
+        </p>
+
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:tepaceantonio@gmail.com">
+            tepaceantonio@gmail.com
+          </a>
+          <a class="btn btn--primary" href="mailto:antonio.tepace@cvsu.edu.ph">
+            antonio.tepace@cvsu.edu.ph
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/Starboysss" target="_blank" rel="noopener">
+            github.com/Starboysss
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© <span id="year">2026</span> Antonio F. Tepace</p>
+      <p class="site-footer__meta">Trece Martires City, Cavite · Philippines</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
