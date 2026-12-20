@@ -1,6 +1,6 @@
 /* ============================================================
    Antonio F. Tepace — Portfolio
-   styles.css
+   style.css
    ============================================================ */
 
 :root {
@@ -20,9 +20,9 @@
   --font-sans:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
 
-  --stage:      min(560px, 92vw);
-  --ring-inner: calc(var(--stage) * 0.27);
-  --ring-outer: calc(var(--stage) * 0.345);
+  --stage:      min(580px, 92vw);
+  --ring-inner: calc(var(--stage) * 0.275);
+  --ring-outer: calc(var(--stage) * 0.355);
 }
 
 /* ---------- Reset ---------- */
@@ -177,7 +177,7 @@ a   { color: inherit; }
 }
 
 .hero__inner {
-  width: min(1180px, 100%);
+  width: min(1220px, 100%);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(2rem, 5vw, 4rem);
@@ -226,8 +226,8 @@ a   { color: inherit; }
 
 .hero__lede {
   margin: 1.6rem 0 0;
-  max-width: 46ch;
-  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  max-width: 48ch;
+  font-size: clamp(0.98rem, 1.3vw, 1.08rem);
   line-height: 1.75;
   color: var(--text-dim);
 }
@@ -329,7 +329,6 @@ a   { color: inherit; }
   height: var(--stage);
 }
 
-/* decorative dashed rings */
 .deco {
   position: absolute;
   top: 50%;
@@ -351,7 +350,6 @@ a   { color: inherit; }
   border: 1px dashed rgba(255, 255, 255, 0.06);
 }
 
-/* centre avatar */
 .orbit-core {
   position: absolute;
   top: 50%;
@@ -359,7 +357,7 @@ a   { color: inherit; }
   z-index: 3;
   display: grid;
   place-items: center;
-  width: clamp(140px, 32%, 180px);
+  width: clamp(136px, 30%, 176px);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
@@ -383,7 +381,6 @@ a   { color: inherit; }
   color: var(--accent);
 }
 
-/* rotating rings */
 .orbit {
   position: absolute;
   inset: 0;
@@ -391,15 +388,14 @@ a   { color: inherit; }
   will-change: transform;
 }
 
-.orbit--inner { animation-duration: 34s; }
-.orbit--outer { animation-duration: 46s; }
+.orbit--inner { animation-duration: 38s; }
+.orbit--outer { animation-duration: 48s; }
 
 @keyframes orbit-spin {
   from { transform: rotate(0deg); }
   to   { transform: rotate(360deg); }
 }
 
-/* slots sit at an angle and radius */
 .slot {
   position: absolute;
   top: 50%;
@@ -413,21 +409,19 @@ a   { color: inherit; }
 .orbit--inner .slot { --radius: var(--ring-inner); }
 .orbit--outer .slot { --radius: var(--ring-outer); }
 
-/* counter-rotate children so they stay upright */
 .slot > * {
   animation: orbit-counter linear infinite;
   will-change: transform;
 }
 
-.orbit--inner .slot > * { animation-duration: 34s; }
-.orbit--outer .slot > * { animation-duration: 46s; }
+.orbit--inner .slot > * { animation-duration: 38s; }
+.orbit--outer .slot > * { animation-duration: 48s; }
 
 @keyframes orbit-counter {
   from { transform: rotate(calc(-1 * var(--angle, 0deg))); }
   to   { transform: rotate(calc(-1 * var(--angle, 0deg) - 360deg)); }
 }
 
-/* pause on hover */
 .orbit-stage:hover .orbit,
 .orbit-stage:hover .slot > * {
   animation-play-state: paused;
@@ -438,12 +432,12 @@ a   { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.5rem 0.95rem;
+  padding: 0.42rem 0.8rem;
   border-radius: 999px;
   background: var(--accent-soft);
   border: 1px solid var(--accent-line);
   color: var(--accent);
-  font-size: clamp(0.72rem, 1.8vw, 0.82rem);
+  font-size: clamp(0.68rem, 1.5vw, 0.78rem);
   font-weight: 500;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -454,7 +448,7 @@ a   { color: inherit; }
 
 /* ---------- Orbit cards ---------- */
 .card {
-  width: clamp(118px, 30vw, 168px);
+  width: clamp(118px, 28vw, 162px);
   padding: 0.85rem 0.95rem;
   border-radius: 14px;
   text-align: left;
@@ -497,7 +491,7 @@ a   { color: inherit; }
 }
 
 .section__inner {
-  width: min(820px, 100%);
+  width: min(920px, 100%);
   margin-inline: auto;
 }
 
@@ -516,7 +510,7 @@ a   { color: inherit; }
 }
 
 .prose {
-  max-width: 68ch;
+  max-width: 70ch;
   margin: 0 0 1.2rem;
   font-size: 1rem;
   line-height: 1.8;
@@ -558,7 +552,7 @@ a   { color: inherit; }
 /* ---------- Skills ---------- */
 .skills {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 1.25rem;
   margin-top: 2rem;
 }
@@ -580,7 +574,7 @@ a   { color: inherit; }
   margin: 0 0 0.6rem;
   font-family: var(--font-serif);
   font-weight: 500;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   color: var(--text);
 }
 
@@ -773,7 +767,12 @@ a   { color: inherit; }
 
 @media (max-width: 520px) {
   :root {
-    --stage: min(400px, 94vw);
+    --stage: min(410px, 95vw);
+  }
+
+  .chip {
+    padding: 0.32rem 0.62rem;
+    font-size: 0.62rem;
   }
 
   .hero__actions .btn { flex: 1 1 auto; }
